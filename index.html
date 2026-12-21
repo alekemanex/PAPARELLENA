@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Reina de la Papa Rellena | Tradición & Sabor Criollo</title>
+  <meta name="description" content="Auténtica papa rellena casera: el punto exacto entre papa canchán y yungay, relleno generoso de carne, aceituna y huevo. Acompañada de su refresco de cebada heladito.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+  <!-- Favicon con icono real -->
+  <link rel="icon" type="image/jpeg" href="ima/icon.jpeg">
+  <link rel="apple-touch-icon" href="ima/icon.jpeg">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER & NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="logo">
+        <img src="ima/icon.jpeg" alt="Logo Sabor Criollo" class="logo-img">
+        <span class="logo-text">Rellena<strong>Xpress</strong></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li><a href="#historia" class="nav-link">Historia</a></li>
+          <li><a href="#ingredientes" class="nav-link">El Secreto</a></li>
+          <li><a href="#cebada" class="nav-link">Refresco de Cebada</a></li>
+          <li><a href="#galeria" class="nav-link">Fotos Reales</a></li>
+          <li><a href="#pedido" class="nav-link">Hacer Pedido</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge-pill">
+          <i class="fa-solid fa-award"></i> 100% Casera y Criolla
+        </div>
+        <h1 class="hero-title">
+          Dorada por fuera, <br>
+          <span class="text-highlight">puro sabor criollo</span> <br>
+          por dentro.
+        </h1>
+        <p class="hero-description">
+          El balance perfecto de nuestra tierra: la suavidad arenosa de la <strong>papa canchán</strong> combinada con la textura ideal de la <strong>papa yungay</strong>, rellena con carne seleccionada, huevo y aceituna botija. ¡Pruébala con su salsa criolla y su cebada helada!
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#pedido" class="btn btn-primary">
+            <i class="fa-solid fa-utensils"></i> Personalizar Pedido
+          </a>
+          <a href="https://wa.me/51940800318?text=Hola!%20Quisiera%20información%20sobre%20las%20papas%20rellenas" 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="btn btn-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> +51 940 800 318
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">2</span>
+            <span class="stat-text">Papas peruanas seleccionadas</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">100%</span>
+            <span class="stat-text">Fresco al momento</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">+Cebada</span>
+            <span class="stat-text">Refresco tradicional heladito</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-plate">
+          <div class="plate-inner">
+            <div class="potato-badge">¡Recién Salida! 🔥 S/. 5.00</div>
+            <div class="hero-image-wrapper">
+              <img src="ima/pap.jpg" alt="Papa Rellena Dorada y Crocante" class="hero-real-img">
+              <div class="hero-brand-stamp">
+                <img src="ima/icon.jpeg" alt="Logo Sabor Criollo" class="stamp-img">
+              </div>
+            </div>
+            <div class="plate-details">
+              <h3>Papa Rellena Criolla Tradicional</h3>
+              <p>Dorada por fuera, masa suave de Canchán y Yungay, rellena de carne molida, huevo y aceituna botija.</p>
+              <div class="plate-tags">
+                <span><i class="fa-solid fa-check"></i> S/. 5.00 la unidad</span>
+                <span><i class="fa-solid fa-check"></i> Con Mayonesa y Ají casero</span>
+                <span><i class="fa-solid fa-check"></i> Cebada Helada desde S/. 2.00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN: HISTORIA ==================== -->
+  <section class="section history" id="historia">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Nuestra Tradición</span>
+        <h2 class="section-title">El Origen Histórico de la Papa Rellena</h2>
+        <div class="separator"></div>
+        <p class="section-subtitle">
+          Un manjar nacido del ingenio, la valentía y el amor por la tierra peruana.
+        </p>
+      </div>
+
+      <div class="history-grid">
+        <div class="history-card">
+          <div class="history-icon"><i class="fa-solid fa-shield-heart"></i></div>
+          <h3>Nacida en Tiempos de Guerra (1879)</h3>
+          <p>
+            Durante la <strong>Guerra del Pacífico</strong>, los soldados peruanos emprendían largas marchas a través de los Andes y la costa. Para alimentar a los combatientes sin que la comida se echara a perder ni pesara demasiado, las valerosas mujeres (las <em>rabonas</em>) idearon una solución maestra: cocinar carne picada sazonada y envolverla por completo en una densa masa de papas cocidas.
+          </p>
+        </div>
+
+        <div class="history-card highlight-card">
+          <div class="history-icon"><i class="fa-solid fa-fire"></i></div>
+          <h3>El Secreto de la Envoltura Dorada</h3>
+          <p>
+            Al freírse, la capa exterior formaba una costra dorada y crocante que funcionaba como un contenedor térmico natural. Se envolvían en paños limpios o chalas secas, permitiendo a los soldados llevar un almuerzo completo, nutritivo y caliente en sus mochilas durante días enteros.
+          </p>
+        </div>
+
+        <div class="history-card">
+          <div class="history-icon"><i class="fa-solid fa-utensils"></i></div>
+          <h3>De la Batalla al Corazón Criollo</h3>
+          <p>
+            Con el paso de las décadas, aquella receta de supervivencia bajó a las tabernas de Lima, los mercados y las cocinas familiares, incorporando ingredientes criollos como la <strong>aceituna de botija</strong>, el <strong>huevo duro</strong> y su infaltable <strong>salsa de cebolla morada con ají</strong>. Hoy llevamos con orgullo esta receta que honra la historia del Perú.
+          </p>
+        </div>
+      </div>
+
+      <div class="history-quote">
+        <i class="fa-solid fa-quote-left quote-icon"></i>
+        <p>"La papa rellena no es solo comida: es resistencia, ingenio patrio y el abrazo cálido de la sazón peruana hecho bocado."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN: INGREDIENTES ==================== -->
+  <section class="section ingredients" id="ingredientes">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">El Secreto de la Receta</span>
+        <h2 class="section-title">Ingredientes de Primera Calidad</h2>
+        <div class="separator"></div>
+        <p class="section-subtitle">
+          El secreto de una papa rellena perfecta no es casualidad: es el equilibrio exacto entre dos tipos de papas y un relleno generoso.
+        </p>
+      </div>
+
+      <div class="ingredients-container">
+        <!-- Parte 1: La Masa Perfecta -->
+        <div class="ingredient-block">
+          <div class="block-header">
+            <span class="step-num">01</span>
+            <div>
+              <h3>La Masa Dual: El Gran Secreto</h3>
+              <p>Ni muy seca ni aguada: la mezcla matemática de dos papas emblemáticas.</p>
+            </div>
+          </div>
+
+          <div class="potatoes-dual-grid">
+            <div class="potato-card canchan">
+              <div class="potato-icon"><i class="fa-solid fa-seedling"></i></div>
+              <div class="potato-info">
+                <h4>Papa Canchán <span>(Arenosa)</span></h4>
+                <p>Brinda suavidad esponjosa, absorbe los sabores criollos y proporciona ese dorado crujiente irresistible al tocar el aceite caliente.</p>
+                <div class="attribute-bar">
+                  <span class="attr-label">Textura arenosa:</span>
+                  <div class="bar"><div class="fill" style="width: 95%;"></div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="potato-plus">
+              <span>+</span>
+            </div>
+
+            <div class="potato-card yungay">
+              <div class="potato-icon"><i class="fa-solid fa-gem"></i></div>
+              <div class="potato-info">
+                <h4>Papa Yungay <span>(Chiclosa / Firme)</span></h4>
+                <p>Aporta la elasticidad natural y la cohesión necesaria para amasar sin que la papa se quiebre ni se abra durante la fritura.</p>
+                <div class="attribute-bar">
+                  <span class="attr-label">Elasticidad y firmeza:</span>
+                  <div class="bar"><div class="fill" style="width: 90%;"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Parte 2: El Relleno -->
+        <div class="ingredient-block mt-4">
+          <div class="block-header">
+            <span class="step-num">02</span>
+            <div>
+              <h3>El Relleno Tradicional al Detalle</h3>
+              <p>Un guiso jugoso, sazonado a fuego lento con el auténtico toque criollo.</p>
+            </div>
+          </div>
+
+          <div class="filling-cards-grid">
+            <div class="filling-card">
+              <div class="card-icon"><i class="fa-solid fa-drumstick-bite"></i></div>
+              <h4>Carne Molida Seleccionada</h4>
+              <p>Carne tierna y jugosa sofrita con ajo, cebolla picada fina, comino y ají especial para un relleno que no reseca.</p>
+            </div>
+
+            <div class="filling-card">
+              <div class="card-icon"><i class="fa-solid fa-egg"></i></div>
+              <h4>Huevo Duro en Trozos</h4>
+              <p>Cocido exactamente en su punto, aporta la textura cremosa tradicional en cada bocado.</p>
+            </div>
+
+            <div class="filling-card">
+              <div class="card-icon"><i class="fa-solid fa-circle-dot"></i></div>
+              <h4>Aceituna Negra Botija</h4>
+              <p>Aceituna seleccionada de intenso sabor y color, el toque salino inconfundible del relleno peruano.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN: REFRESCO DE CEBADA ==================== -->
+  <section class="section cebada" id="cebada">
+    <div class="container cebada-grid">
+      <div class="cebada-info">
+        <span class="section-tag tag-cebada">El Acompañante Obligatorio</span>
+        <h2 class="section-title">Refresco de Cebada Tradicional</h2>
+        <div class="separator-left"></div>
+        <p class="cebada-lead">
+          Una papa rellena recién frita, caliente y crujiente, <strong>solo se disfruta de verdad con un buen vaso de refresco de cebada heladito</strong>.
+        </p>
+
+        <ul class="cebada-benefits">
+          <li>
+            <i class="fa-solid fa-temperature-arrow-down"></i>
+            <div>
+              <strong>Equilibrio y Frescura:</strong>
+              <span>Contrarresta el calor y la fritura con una sensación refrescante e hidratante instantánea.</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-lemon"></i>
+            <div>
+              <strong>Hervido Artesanal:</strong>
+              <span>Tostada a punto caramelo, infusionada con toques cítricos de limón y endulzada al punto justo.</span>
+            </div>
+          </li>
+          <li>
+            <i class="fa-solid fa-heart-pulse"></i>
+            <div>
+              <strong>Digestivo y Natural:</strong>
+              <span>Tradición peruana conocida por sus propiedades saludables y digestivas.</span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="combo-banner">
+          <i class="fa-solid fa-champagne-glasses"></i>
+          <div>
+            <strong>¡Pídelas en Combo!</strong>
+            <span>Cada papa rellena sabe el doble de rica con su cebada bien helada.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cebada-visual">
+        <div class="glass-card">
+          <div class="drink-image-wrapper">
+            <img src="ima/ceb.jpg" alt="Vaso de Refresco de Cebada Heladito" class="drink-real-img">
+            <span class="drink-badge">Bien Heladito ❄️</span>
+          </div>
+          <div class="drink-card-content">
+            <h3>Cebada Andina Casera</h3>
+            <p>Tostada a punto caramelo, hervida con limón y servida con hielo para máximo frescor.</p>
+            <div class="cebada-prices-chips">
+              <span class="price-chip"><strong>Mediano:</strong> S/. 4.00</span>
+              <span class="price-chip"><strong>Pequeño:</strong> S/. 2.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN: FOTOS REALES ==================== -->
+  <section class="section gallery" id="galeria">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Fotos 100% Reales</span>
+        <h2 class="section-title">De Nuestra Cocina a tu Mesa</h2>
+        <div class="separator"></div>
+        <p class="section-subtitle">
+          Sin filtros de IA ni imágenes artificiales: así se ven y se disfrutan nuestras auténticas papas rellenas caseras recién salidas de la sartén.
+        </p>
+      </div>
+
+      <!-- Cartel temporal mientras aún no se cuentan con fotos reales.
+           Cuando tengas tus fotos, reemplaza este bloque por tus tarjetas .gallery-grid -->
+      <div class="gallery-coming-soon">
+        <div class="coming-soon-icon">
+          <i class="fa-solid fa-camera-retro"></i>
+        </div>
+        <span class="coming-soon-badge">Pronto...</span>
+        <h3>¡Muy pronto subiremos fotos reales!</h3>
+        <p>
+          Estamos preparando fotos 100% reales y sin filtros de nuestras papas rellenas recién fritas y nuestro refresco de cebada heladito. Mientras tanto, ¡pruébalas directo en tu mesa!
+        </p>
+        <a href="#pedido" class="btn btn-primary">
+          <i class="fa-solid fa-utensils"></i> Hacer un Pedido Ahora
+        </a>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- ==================== SECCIÓN: HAZ TU PEDIDO ==================== -->
+  <section class="section order" id="pedido">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Directo a tu Mesa</span>
+        <h2 class="section-title">Haz tu Pedido por WhatsApp</h2>
+        <div class="separator"></div>
+        <p class="section-subtitle">
+          Arma tu pedido aquí abajo en segundos y se enviará listo a nuestro WhatsApp oficial: <strong>+51 940 800 318</strong>.
+        </p>
+      </div>
+
+      <div class="order-wrapper">
+        <div class="order-box">
+          <form id="order-form" onsubmit="return false;">
+            
+            <!-- Cantidad de papas -->
+            <div class="form-group">
+              <div class="label-with-price">
+                <label class="form-label" for="qty-potato">
+                  <i class="fa-solid fa-utensils"></i> ¿Cuántas Papas Rellenas deseas?
+                </label>
+                <span class="price-pill-tag">S/. 5.00 c/u</span>
+              </div>
+              <div class="qty-and-subtotal">
+                <div class="qty-selector">
+                  <button type="button" class="qty-btn" id="btn-minus" aria-label="Disminuir"><i class="fa-solid fa-minus"></i></button>
+                  <input type="number" id="qty-potato" value="2" min="1" max="50" readonly>
+                  <button type="button" class="qty-btn" id="btn-plus" aria-label="Aumentar"><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <div class="subtotal-indicator" id="potato-subtotal-text">
+                  Subtotal: <strong>S/. 10.00</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- ¿Desea Refresco de Cebada? (Mediano S/ 4, Pequeño S/ 2, Sin refresco S/ 0) -->
+            <div class="form-group">
+              <label class="form-label">
+                <i class="fa-solid fa-glass-water"></i> Refresco de Cebada Heladito:
+              </label>
+              <div class="radio-options radio-options-3">
+                <label class="radio-card selected" data-drink-size="mediano" data-price="4">
+                  <input type="radio" name="cebada_option" value="Mediano (S/. 4.00)" data-price="4" checked>
+                  <span class="radio-mark"></span>
+                  <div class="radio-text">
+                    <strong>🥤 Tamaño Mediano</strong>
+                    <span class="radio-price-tag">+ S/. 4.00</span>
+                    <small>Aprox. 500 ml • Bien helada</small>
+                  </div>
+                </label>
+
+                <label class="radio-card" data-drink-size="pequeno" data-price="2">
+                  <input type="radio" name="cebada_option" value="Pequeño (S/. 2.00)" data-price="2">
+                  <span class="radio-mark"></span>
+                  <div class="radio-text">
+                    <strong>🥤 Tamaño Pequeño</strong>
+                    <span class="radio-price-tag">+ S/. 2.00</span>
+                    <small>Aprox. 300 ml • Vaso personal</small>
+                  </div>
+                </label>
+
+                <label class="radio-card" data-drink-size="ninguno" data-price="0">
+                  <input type="radio" name="cebada_option" value="Sin refresco (S/. 0.00)" data-price="0">
+                  <span class="radio-mark"></span>
+                  <div class="radio-text">
+                    <strong>🚫 Sin Refresco</strong>
+                    <span class="radio-price-tag">S/. 0.00</span>
+                    <small>Solo las papas rellenas</small>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- ¿Para cuándo es tu pedido? (Para Hoy o Programado para otro día) -->
+            <div class="form-group delivery-timing-group">
+              <label class="form-label">
+                <i class="fa-solid fa-calendar-check"></i> ¿Cuándo deseas recibir tu pedido?
+              </label>
+              <div class="delivery-type-grid">
+                <label class="delivery-type-card selected" id="type-today-label">
+                  <input type="radio" name="order_timing" value="hoy" checked>
+                  <span class="delivery-icon-badge"><i class="fa-solid fa-bolt"></i></span>
+                  <div class="delivery-type-info">
+                    <strong>Para Hoy Mismo</strong>
+                    <small>Lo antes posible según atención</small>
+                  </div>
+                </label>
+
+                <label class="delivery-type-card" id="type-scheduled-label">
+                  <input type="radio" name="order_timing" value="programado">
+                  <span class="delivery-icon-badge"><i class="fa-solid fa-calendar-day"></i></span>
+                  <div class="delivery-type-info">
+                    <strong>Programar para otro día</strong>
+                    <small>Ej: Pide hoy y recíbelo el martes</small>
+                  </div>
+                </label>
+              </div>
+
+              <!-- Bloque desplegable de fecha y hora cuando se programa -->
+              <div class="scheduled-fields" id="scheduled-fields" style="display: none;">
+                <div class="scheduled-box-inner">
+                  <div class="scheduled-header">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <span>Indica el día y la hora para programar tu pedido calientito:</span>
+                  </div>
+                  <div class="form-grid-2">
+                    <div class="form-subgroup">
+                      <label class="form-sublabel" for="scheduled-date">Fecha de entrega:</label>
+                      <input type="date" id="scheduled-date" class="form-input">
+                    </div>
+                    <div class="form-subgroup">
+                      <label class="form-sublabel" for="scheduled-time">Hora aproximada:</label>
+                      <select id="scheduled-time" class="form-input">
+                        <option value="11:30 AM">11:30 AM</option>
+                        <option value="12:00 PM">12:00 PM</option>
+                        <option value="12:30 PM">12:30 PM</option>
+                        <option value="1:00 PM" selected>1:00 PM (Almuerzo)</option>
+                        <option value="1:30 PM">1:30 PM</option>
+                        <option value="2:00 PM">2:00 PM</option>
+                        <option value="2:30 PM">2:30 PM</option>
+                        <option value="3:00 PM">3:00 PM</option>
+                        <option value="4:00 PM">4:00 PM</option>
+                        <option value="5:00 PM">5:00 PM</option>
+                      </select>
+                    </div>
+                  </div>
+                  <small class="scheduled-help-text">✨ Te confirmaremos la reserva al instante por WhatsApp.</small>
+                </div>
+              </div>
+            </div>
+
+            <!-- Acompañamiento extra -->
+            <div class="form-group">
+              <label class="form-label">
+                <i class="fa-solid fa-jar"></i> Cremas y Salsas (Opcional):
+              </label>
+              <div class="checkbox-options">
+                <label class="check-pill checked" id="pill-mayonesa">
+                  <input type="checkbox" id="check-salsa" checked>
+                  <span class="check-box-icon"><i class="fa-solid fa-check"></i></span>
+                  <span class="check-label-text">Mayonesa</span>
+                </label>
+                <label class="check-pill checked" id="pill-aji">
+                  <input type="checkbox" id="check-aji" checked>
+                  <span class="check-box-icon"><i class="fa-solid fa-check"></i></span>
+                  <span class="check-label-text">Ají de la Casa</span>
+                </label>
+              </div>
+              <small class="cremas-note">💡 Puedes elegir ambos, solo uno o desmarcar ambos si no deseas cremas.</small>
+            </div>
+
+            <!-- Datos opcionales -->
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="client-name">Tu Nombre (Opcional):</label>
+                <input type="text" id="client-name" class="form-input" placeholder="Ej: Juan Pérez">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="client-address">Dirección / Delivery (Opcional):</label>
+                <input type="text" id="client-address" class="form-input" placeholder="Ej: Calle Los Sauces 123">
+              </div>
+            </div>
+
+            <!-- Resumen Detallado y Botón de Enlace -->
+            <div class="order-summary-box">
+              <div class="summary-breakdown">
+                <div class="breakdown-row">
+                  <span id="breakdown-potatoes-label">2 Papas Rellenas:</span>
+                  <strong id="breakdown-potatoes-price">S/. 10.00</strong>
+                </div>
+                <div class="breakdown-row">
+                  <span id="breakdown-drink-label">Refresco de Cebada:</span>
+                  <strong id="breakdown-drink-price">No</strong>
+                </div>
+                <div class="breakdown-row">
+                  <span>Cremas:</span>
+                  <strong id="breakdown-cremas-text">Mayonesa y Ají de la Casa</strong>
+                </div>
+                <div class="breakdown-row delivery-timing-row">
+                  <span>Entrega:</span>
+                  <strong id="breakdown-delivery-timing">Para Hoy Mismo</strong>
+                </div>
+                <div class="breakdown-divider"></div>
+                <div class="breakdown-total-row">
+                  <span class="total-title">Total a Pagar Estimado:</span>
+                  <span class="total-amount" id="total-price-display">S/. 10.00</span>
+                </div>
+              </div>
+
+              <button type="button" id="btn-send-whatsapp" class="btn btn-whatsapp-order">
+                <i class="fa-brands fa-whatsapp"></i> Enviar Pedido por WhatsApp (+51 940 800 318)
+              </button>
+            </div>
+
+          </form>
+        </div>
+
+        <div class="order-side-column">
+          <div class="contact-info-card">
+            <div class="contact-card-header">
+              <h3><i class="fa-solid fa-store"></i> Información Directa</h3>
+              <p>Atención personalizada y pedidos al instante.</p>
+            </div>
+
+            <div class="contact-details">
+              <div class="detail-row">
+                <div class="detail-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div>
+                  <span class="detail-title">WhatsApp de Pedidos</span>
+                  <a href="https://wa.me/51940800318" class="detail-link">+51 940 800 318</a>
+                </div>
+              </div>
+
+              <div class="detail-row">
+                <div class="detail-icon"><i class="fa-solid fa-clock"></i></div>
+                <div>
+                  <span class="detail-title">Horario de Atención</span>
+                  <span>Lunes a Domingo: 9:00 AM - 5:00 PM</span>
+                </div>
+              </div>
+
+              <div class="detail-row">
+                <div class="detail-icon"><i class="fa-solid fa-motorcycle"></i></div>
+                <div>
+                  <span class="detail-title">Modalidad</span>
+                  <span>Entregas a domicilio (Delivery) y recojo</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="guarantee-box">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>Garantía de sabor: servidas calientes y con insumos del día.</span>
+            </div>
+          </div>
+
+          <!-- Dirección para recojo si no deseas delivery -->
+          <div class="pickup-info-card">
+            <div class="pickup-card-header">
+              <div class="pickup-icon-badge"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h4>Punto de Recojo</h4>
+                <p>¿No deseas delivery? Recoge tu papa rellena aquí:</p>
+              </div>
+            </div>
+            <div class="pickup-address-box">
+              <i class="fa-solid fa-map-pin"></i>
+              <span>Mz 26 Lote 30, Buenos Milagros</span>
+            </div>
+            <small class="pickup-note">
+              <i class="fa-solid fa-bell"></i>
+              <span>Te avisamos por WhatsApp cuando tu pedido esté listo para recoger.</span>
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BOTÓN FLOTANTE DE WHATSAPP ==================== -->
+  <a href="https://wa.me/51940800318" 
+     class="wsp-float" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wsp-float-tooltip">¡Escríbenos por WhatsApp!</span>
+  </a>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h3><i class="fa-solid fa-fire-burner"></i> Sabor Criollo</h3>
+        <p>Tradición y sabor peruano en cada bocado. Canchán, Yungay y refresco de cebada bien helado.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#historia">Historia</a>
+        <a href="#ingredientes">El Secreto</a>
+        <a href="#cebada">Cebada</a>
+        <a href="#galeria">Fotos Reales</a>
+        <a href="#pedido">Pedidos</a>
+      </div>
+
+      <div class="footer-copy">
+        <p>© 2026 Sabor Criollo - Papa Rellena Tradicional. Todos los derechos reservados.</p>
+        <p>Pedidos oficiales al <a href="https://wa.me/51940800318">+51 940 800 318</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
