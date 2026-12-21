@@ -1,5 +1,5 @@
 // Constante del número de WhatsApp oficial y precio unitario
-const PHONE_NUMBER = "51940800318";
+const PHONE_NUMBER = "51972252412";
 const PAPA_UNIT_PRICE = 5; // S/. 5.00 por papa rellena en el cálculo de la web
 
 document.addEventListener("DOMContentLoaded", () => {
